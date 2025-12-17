@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>licat.co</title>
+<style>
+  /* Reset & basics */
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7efe9;
+    color: #5c3a21;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* Container */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  /* Header */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+  }
+  .logo {
+    font-weight: bold;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+  }
+  nav a {
+    margin-left: 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 1.2px;
+  }
+  nav a:hover {
+    color: #a16a3f;
+  }
+  .btn-order {
+    background-color: #7b4a24;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .btn-order:hover {
+    background-color: #a16a3f;
+  }
+
+  /* Main content */
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 0;
+  }
+  .main-text {
+    flex: 1 1 400px;
+    max-width: 500px;
+  }
+  .main-text h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+  .main-text p {
+    color: #8a6f4c;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+  }
+
+  /* Button below heading */
+  .main-text .btn-main {
+    background-color: #7b4a24;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+  }
+  .main-text .btn-main:hover {
+    background-color: #a16a3f;
+  }
+
+  /* Image gallery on right */
+  .main-images {
+    flex: 1 1 400px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+  .main-images img {
+    border-radius: 15px;
+    max-width: 180px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+    transition: transform 0.3s ease;
+  }
+  .main-images img:hover {
+    transform: scale(1.1);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    main {
+      flex-direction: column;
+      padding: 20px 0;
+    }
+    .main-images {
+      justify-content: center;
+    }
+  }
+
+ 
+</style>
+
+
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">LICAT.CO ₍^. .^₎Ⳋ</div>
+      <nav>
+        <a href="licat.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#" class="btn-order">Order Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="main-text">
+	<h1>Freshly Baked,<br />Made Just For YOU!</h1>
+        <p>𐙚⋆Discover the aroma of fresh chocolate straight from the oven.</p>
+        <button class="btn-main">Order Now</button>
+      </div>
+
+      <div class="main-images">
+        <img src="brownie.jpg" alt="Croissant 1" />
+        <img src="bundlewhite.jpg" alt="Croissant 2" />
+        <img src="cookie.jpg" alt="Pastry 1" />
+       
+	
+	
+      </div>
+    </main>
+  </div>
+
+<br>
+<center><p>~ 'Bitter about life? Sweeten up with a treat! ' ~</p></center>
+
+</body>
+</html>
